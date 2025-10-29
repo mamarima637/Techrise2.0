@@ -1,0 +1,119 @@
+ #x=[1,2,3]
+ #print(x)
+ #y=[banana]
+ #print(y)
+ #names=["favour","gift","chiboy","peace","godwill","delight"]
+ #print(names[4])
+ #names[2]="godsend"
+  #print(names)
+ #fruits=("orange","apple","mango","pawpaw","banana")
+# print(fruits[3]
+ #dictionary(dict):unordered,mutable,
+ #dict={"name":"Alice","age":20,"weight":24.4}
+# print={dict(name)
+# LST=[90,91,140,120,70,18]
+# Abuit=[]
+# for item in 2ST:
+# if itme is 100:
+# Abuit oppend(item)
+# print(Abuit)
+# Fruit=[orange,banana,apple]
+# if apple is a Fruit
+# Print(true)
+# Print(item if not a fruit)
+# a=3,b=5,c=7,d=20
+# Print(a>b)
+# Name"=alice/olisa"
+# Print(Name.split("alice/olisa"))
+# Age="75"
+# Age=int[Age]
+# Print[type(Age)]
+# x=10
+# if x > 0:
+#     print("x is positive")
+# elif x==0:
+#     print("x is zero")
+# else:
+#    print("xis negative")
+#  list=[1,2,3,4,5,6,7,8,9,10]
+# for num in list:
+#     print(num)
+#      print(num*2)
+# x=range(50)
+# print(list(range(0,50,2)))
+# rg=range(50)
+# even=[]
+# for i in rg:
+#     if i % 2 == 0 and i>0:
+#         even.append(i)
+# even.append(50)
+# print(even)
+# rg=range(50)
+# even=[]
+# for i in rg:
+#   if i/2==0 and i>0:
+#    even.append(i)
+# even.append(50)
+# #  print(even)
+# HR=[150,160,110,90,100,120,91,94,96,153,200,270,20,16,112,115,125]
+# New_Born=[]
+# Children=[]
+# Adults=[]
+# Outliers=[]
+ 
+# for rate in HR:
+#      if 125 <= rate <= 153:
+#         New_Born.append(rate)
+ 
+#      elif 110 <= rate <= 120:
+#         Children.append(rate)
+#      elif 90 <= rate <= 100:
+#         Adults.append(rate)
+#      else:
+#         Outliers.append(rate)
+# print("New_Born Heart Rates:",New_Born)
+# print("Children Heart Rates:",Children)
+# print("Adults Heart Rates",Adults)
+#  print("Outlier Heart Rates",Outliers) 
+
+# list1 = ("********************")
+# list2 = ("*                  *")
+# list3 = ("*     WELCOME      *")
+
+# print(list1)
+# print(list2)
+# print(list3)
+# print(list1)  
+# print(list2)
+
+# X =5
+# print(not(X>3 and X <10))
+
+# X=("apple","banana")
+# Y=("apple","banana")
+# z=X
+# print (X is z)
+# "returns True because Z is the same object as X" 
+# print(X is Y)
+
+# fruits=("apple","banana","cherry")
+# print("banana" in fruits)
+
+# fruits =["apple","banana","cherry"]
+# for x in fruits:
+#     print(x)
+#     if x == "banana":
+#         break
+
+# fruits=["apple","banana","cherry"]
+# for x in fruits:
+#      if x == "banana":
+#           continue 
+#      print(x)
+
+# for x in range(6):
+#     print(x)
+# else:
+#    print("finally finished")
+
+

@@ -1,0 +1,168 @@
+# y= 10
+# x= 5
+# z= y+x
+# print(z)
+
+# CONDITIONAL CONTORL
+# x= 15
+# y= 3
+# if y <= 2:
+#   print(x+y)
+# else:
+#   print(x*y)
+
+# int1 = int(input("Please Enter Number:"))
+# if 20>= int1 >=10:
+#     print("you have a car")
+# else:
+#     print("try aagain next time")
+# int1 = int(input("Please Enter Number:"))
+# if 20>=int1 >=10:
+#     print("you won a car")
+# elif 40>=int1<=50:
+#     print("you have won a van")    
+# else:
+#     print("try again")
+
+# x=range(5)
+# for num in x:
+#     print(num)
+
+# fruits =("apple","orange","mango","pawpaw","banana")
+# for fruits in fruits:
+#     print(f"I Like {fruits}\n")
+
+# x=5728725
+# for num in y:
+#     print(y)
+
+# Dict1={"Name":"favour","class":"junoir","age":"13","subject":"english"}
+# for x in Dict1:
+#     print(x)
+#     if u want to look over a list in dict dot.
+# for n in Dict1.values():
+#     print(n)
+
+# rg=range(1,13) 
+# for number in rg: 
+#  print(number*2)
+
+# row = 5
+# for i in range(row):
+#     for j in range(i):
+#         print("*",end =" ")
+#         print()
+# range(5)
+# for i in range(5):
+#     print(i,end=" ")
+# range(5) 
+# for i in range (5):
+#     print(i)   
+# count=0
+# while count <=5:
+#     print("God is good")
+#     count+= 1
+# count=0
+# while count <=5:
+#     print("God is good")
+
+# x= range(1,13)
+# for item in x:
+#      for item2 in x:
+#           print(f"{item} x {item2} = {item*item2}")
+#      print()
+
+# list1=[0,3,8,1,6,-3,-5,0]
+# for y in list1:
+#      print(y)
+#      if y<0: 
+#       break 
+
+# list1 =[0,3,8,1,6,-3,-5,0]
+# list2=[]
+# for y in list1:
+#    if y>0:
+#        list2.append(y)
+#    elif y==0:
+#       # print("we don for here")
+#        continue
+#    elif y<0:
+#        #print("we don jam bab erroe")
+#        break
+# print(list2)
+
+# def greet():
+#     print("Hello")
+# greet()
+
+# a=3
+# # b=2
+# def multi(n,m): #takes two number n and m
+#     '''This is a multiplication'''
+#     print(n*m)
+# multi(3,2)
+
+# Name=("favour") 
+# print(Name)
+# def people_Names(Names):
+#     print(f"this is a guy Name:{Names}")
+
+# def fruits(fruit1,fruit2):
+#     print(f"i like {fruit1}. But i love {fruit2}")
+# fruits("banana","udara")
+
+# X=fruits("banana","udara")
+# print(f"the fruit i love is in {X}")
+
+# def add(n,m):
+#     return n+m
+# y=add(6,2)
+# print(y)
+
+# def discount(price,percentage):
+#     d=price*(percentage/100)
+#     selling_price=price-d
+#     return selling_price
+# y=discount(3000,20)
+# print(f"Discounted price is {y}")
+
+# 2+3*4
+# def add(*numbers):
+#     Total=sum(numbers)
+#     return Total
+# y =(10,20,30)
+# print(y)
+
+# def user_profile (**details):
+#     profile={}
+#     for key,value in details.items():
+#       profile[key]=value
+#     return profile
+# user=user_profile(name="favour",age="55",sex="femela")
+# print(user)
+
+# def multi (a,b=2):
+#     return a*b
+# print(multi)
+
+# for i in range(4):
+#  for j in range(4):
+#         print("#",end=" ")
+#  print()
+# multiply=range(1,13)
+# for i in multiply: #row(1-12)
+#     for j in multiply: #calculate product of the multlplication
+#        product=i*j
+#        print(f'{j}x{i}={product:<4}',end="\t")
+#     print()
+
+
+# import Functions_class
+# print(Functions_class.greet())
+
+
+def get_age(name):
+    '''This function gets your age'''
+    user_age=input("How old are you?")#get user age
+    return f'{name},you are {user_age} old.'
+print(get_age("chima"))
